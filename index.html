@@ -204,6 +204,44 @@
   }
   .btn-ghost:hover { color: var(--bottle); border-color: var(--bottle); }
 
+  /* ─────── FOCUS ─────── */
+  .focus {
+    padding: 72px 0;
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    background: var(--cream-deep);
+  }
+  .focus-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  .focus-label {
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--moss);
+    display: flex; align-items: center; gap: 14px;
+    margin-bottom: 16px;
+  }
+  .focus-label .num { color: var(--gold); font-weight: 500; }
+  .focus-name {
+    font-size: clamp(34px, 4.6vw, 56px);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    color: var(--bottle);
+  }
+  .focus-tagline {
+    font-size: 15px;
+    color: var(--ink-soft);
+    max-width: 46ch;
+    line-height: 1.55;
+  }
+
   /* ─────── SECTION BASE ─────── */
   section { position: relative; z-index: 2; scroll-margin-top: 80px; }
   .section-pad { padding: 100px 0; }
@@ -457,6 +495,7 @@
       <span class="logo-text">Pharmaport <em>d.o.o.</em></span>
     </a>
     <div class="nav-links">
+      <a href="#dermocosmetics">Dermocosmetics</a>
       <a href="#services">Services</a>
       <a href="#channels">Channels</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
@@ -480,6 +519,21 @@
         <span class="arrow">→</span>
       </a>
       <a href="#services" class="btn-ghost">What we do</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FOCUS ══════════ -->
+<section class="focus" id="dermocosmetics">
+  <div class="container">
+    <div class="focus-inner reveal">
+      <div>
+        <div class="focus-label"><span class="num">—</span> Our focus</div>
+        <div class="focus-name">Dermocosmetics</div>
+      </div>
+      <p class="focus-tagline">
+        We distribute some of Europe's most respected names in dermocosmetics — and we'd like to add yours.
+      </p>
     </div>
   </div>
 </section>
