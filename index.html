@@ -204,69 +204,6 @@
   }
   .btn-ghost:hover { color: var(--bottle); border-color: var(--bottle); }
 
-  /* ─────── BRANDS ─────── */
-  .brands {
-    padding: 72px 0;
-    border-top: 1px solid var(--rule);
-    border-bottom: 1px solid var(--rule);
-    background: var(--cream-deep);
-  }
-  .brands-header {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 40px;
-    margin-bottom: 48px;
-    flex-wrap: wrap;
-  }
-  .brands-label {
-    font-family: var(--mono);
-    font-size: 11px;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: var(--moss);
-    display: flex; align-items: center; gap: 14px;
-  }
-  .brands-label .num { color: var(--gold); font-weight: 500; }
-  .brands-tagline {
-    font-size: 15px;
-    color: var(--ink-soft);
-    max-width: 46ch;
-    line-height: 1.55;
-  }
-  .brands-list {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 0;
-    border-left: 1px solid var(--rule-strong);
-  }
-  @media (max-width: 1100px) {
-    .brands-list { grid-template-columns: repeat(4, 1fr); }
-  }
-  @media (max-width: 640px) {
-    .brands-list { grid-template-columns: repeat(2, 1fr); }
-  }
-  .brand-cell {
-    padding: 32px 20px;
-    border-right: 1px solid var(--rule-strong);
-    border-top: 1px solid var(--rule-strong);
-    border-bottom: 1px solid var(--rule-strong);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 90px;
-    transition: background .25s;
-  }
-  .brand-cell:hover { background: rgba(30, 58, 46, 0.05); }
-  .brand-name {
-    font-size: 18px;
-    font-weight: 500;
-    letter-spacing: -0.015em;
-    color: var(--ink);
-    text-align: center;
-    line-height: 1.2;
-  }
-
   /* ─────── SECTION BASE ─────── */
   section { position: relative; z-index: 2; scroll-margin-top: 80px; }
   .section-pad { padding: 100px 0; }
@@ -520,7 +457,6 @@
       <span class="logo-text">Pharmaport <em>d.o.o.</em></span>
     </a>
     <div class="nav-links">
-      <a href="#brands">Brands</a>
       <a href="#services">Services</a>
       <a href="#channels">Channels</a>
       <a href="#contact" class="nav-cta">Get in touch</a>
@@ -544,27 +480,6 @@
         <span class="arrow">→</span>
       </a>
       <a href="#services" class="btn-ghost">What we do</a>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════ BRANDS ══════════ -->
-<section class="brands" id="brands">
-  <div class="container">
-    <div class="brands-header reveal">
-      <div class="brands-label"><span class="num">—</span> Brands we represent</div>
-      <p class="brands-tagline">
-        We distribute some of Europe's most respected names in dermocosmetics, pharmacy and supplements — and we'd like to add yours.
-      </p>
-    </div>
-    <div class="brands-list reveal">
-      <div class="brand-cell"><span class="brand-name">Cantabria<br>Labs</span></div>
-      <div class="brand-cell"><span class="brand-name">OMNi-BiOTiC<sup style="font-size:10px;">®</sup></span></div>
-      <div class="brand-cell"><span class="brand-name">Uriage</span></div>
-      <div class="brand-cell"><span class="brand-name">Filorga</span></div>
-      <div class="brand-cell"><span class="brand-name">SVR</span></div>
-      <div class="brand-cell"><span class="brand-name">Lazartigue</span></div>
-      <div class="brand-cell"><span class="brand-name">Fragonard</span></div>
     </div>
   </div>
 </section>
